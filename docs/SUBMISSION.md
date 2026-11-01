@@ -1,5 +1,10 @@
 # Submission
 
+> **The submission window closed on 30 Oct 2026, 10:00 PDT.** This file is kept
+> as planning history. The rules and prize notes below were verified on 2 Oct
+> 2026, and the checklist reflects the plan at that time; it is not being
+> tracked any more.
+
 Deadline **Fri 30 Oct 2026, 10:00 PDT** (18:00 London). Submit **28 Oct**, two
 days early. Nothing new goes in after 26 Oct.
 

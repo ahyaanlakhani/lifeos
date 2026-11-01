@@ -1,12 +1,13 @@
-# LifeOS — Nebius x NVIDIA Hackathon
+# LifeOS on Nemotron
 
 ## What this is
 An always-on personal assistant (LifeOS) running NVIDIA Nemotron models on
 Nebius Token Factory, with agents sandboxed under NemoClaw/OpenShell, and a
 web control plane (Glass Box) making agent activity visible and stoppable.
 
-Deadline: 30 Oct 2026, 10:00 PT. Personal AI track. Feature freeze 22 Oct.
-Video shot by 26 Oct. Submit 28 Oct.
+Status: week 2 of development. Started for the Nebius x NVIDIA Global AI
+Hackathon, whose submission window closed 30 Oct 2026; development continues
+without a deadline. docs/SUBMISSION.md is kept as planning history.
 
 ## Non-negotiables
 - All LLM inference goes through Token Factory. Never add another provider.

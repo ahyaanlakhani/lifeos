@@ -458,3 +458,29 @@ from $0.072 to $0.0004 at the real Ultra rate.
 The reduction is incidental; the real gain is that the model now reads a day
 rather than 3,600 lines of noise. An agent doing the same thing forty times is
 one fact, not forty.
+
+## 2026-11-01 — status reset, and a history rewrite found on the remote
+
+- **Status is now "week 2 of development".** The README and CLAUDE.md had been
+  counting down to the hackathon (`week 2 of 6`, a 30 Oct deadline). That
+  window closed on 30 Oct 2026, so the countdown framing is gone. The project
+  carries on without a deadline. `docs/SUBMISSION.md` is kept, with a banner,
+  as planning history rather than deleted.
+- State of play, unchanged by the above: 468 tests pass offline; the whole
+  system runs in demo mode with no credentials; real Nemotron routing keys and
+  prices are in `routing.yaml`; **no real model call has been made**, because
+  no Token Factory API key has been set up. That one key still gates the
+  Nano-narrated timeline, the agents, and both nightly jobs.
+- **The remote history had been rewritten.** On pulling state before this
+  commit, local `main` was 26 commits ahead and 26 behind `origin/main`, with
+  no common ancestor. The trees were byte-identical; the only difference in
+  any of the 26 commit messages was that the `Co-Authored-By: Claude Opus 5`
+  trailer had been stripped, and the result force-pushed. Treated as the
+  owner's deliberate edit, so the remote was kept as the source of truth.
+  Local `main` was realigned onto it (`git reset --hard origin/main`, after
+  confirming zero uncommitted changes and identical trees) rather than pushing
+  over it. The pre-realignment branch is kept locally as
+  `backup/pre-realign-local-main` and can be deleted once nobody needs it.
+  Worth remembering for next time: `ahead N, behind N` with N equal usually
+  means a rewrite, not new work, and the right move is to compare trees before
+  deciding which side wins.

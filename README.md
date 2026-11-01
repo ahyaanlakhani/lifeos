@@ -10,10 +10,11 @@ The governance problem is the point. An agent with access to your calendar,
 inbox and contacts, running unattended, is only acceptable if you can see what
 it is doing and stop it mid-action from your phone.
 
-> **Status: week 2 of 6.** Everything below either runs today or is marked as
-> not built. Real Nemotron routing keys and prices are in `routing.yaml` as of
-> 1 Oct; the only thing standing between this and a live inference call is an
-> API key.
+> **Status: week 2 of development.** Everything below either runs today or is
+> marked as not built. The whole system runs end to end in demo mode with no
+> credentials. Real Nemotron routing keys and prices are in `routing.yaml`, so
+> the only thing standing between this and a live inference call is a Token
+> Factory API key — nothing has made a real model call yet.
 
 ## Try it — no credentials, no VM, no GPU
 
